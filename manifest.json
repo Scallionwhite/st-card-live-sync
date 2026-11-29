@@ -1,0 +1,12 @@
+{
+  "display_name": "角色卡遠端即時更新器 (Card Live Sync)",
+  "loading_order": 100,
+  "requires": [],
+  "optional": [],
+  "js": "index.js",
+  "css": "style.css",
+  "author": "TavernWeave",
+  "version": "1.0.0",
+  "homePage": "https://github.com/Scallionwhite/st-card-live-sync",
+  "auto_update": true
+}

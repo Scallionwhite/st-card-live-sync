@@ -1,0 +1,126 @@
+/* 角色卡遠端即時更新器 (Card Live Sync) */
+.scls-box {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 6px 2px;
+}
+
+.scls-desc {
+  font-size: 0.88em;
+  opacity: 0.85;
+  line-height: 1.5;
+  margin: 0;
+}
+
+.scls-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  align-items: center;
+}
+
+.scls-input {
+  flex: 1 1 220px;
+  min-width: 0;
+  padding: 8px 10px;
+  border-radius: 6px;
+  border: 1px solid var(--SmartThemeBorderColor, #666);
+  background: var(--SmartThemeBlurTintColor, rgba(0, 0, 0, 0.25));
+  color: var(--SmartThemeBodyColor, #eee);
+  font-size: 0.92em;
+}
+
+.scls-btn {
+  cursor: pointer;
+  min-height: 38px;
+  padding: 6px 12px;
+  border-radius: 6px;
+  border: 1px solid var(--SmartThemeBorderColor, #777);
+  background: var(--SmartThemeQuoteColor, #3a5a78);
+  color: #fff;
+  font-weight: 700;
+  font-size: 0.9em;
+  white-space: nowrap;
+}
+
+.scls-btn:hover {
+  filter: brightness(1.1);
+}
+
+.scls-btn.secondary {
+  background: transparent;
+  color: var(--SmartThemeBodyColor, #eee);
+}
+
+.scls-btn.danger {
+  background: #8f2d26;
+  border-color: #a83c34;
+}
+
+.scls-btn[disabled] {
+  opacity: 0.55;
+  cursor: default;
+}
+
+.scls-list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.scls-item {
+  border: 1px solid var(--SmartThemeBorderColor, #555);
+  border-radius: 8px;
+  padding: 10px;
+  background: var(--SmartThemeBlurTintColor, rgba(0, 0, 0, 0.2));
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.scls-item-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.scls-item-name {
+  font-weight: 800;
+  font-size: 1em;
+}
+
+.scls-item-url {
+  font-size: 0.8em;
+  opacity: 0.78;
+  word-break: break-all;
+}
+
+.scls-item-meta {
+  font-size: 0.8em;
+  opacity: 0.85;
+}
+
+.scls-check {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 0.88em;
+  cursor: pointer;
+}
+
+.scls-log {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-size: 0.82em;
+  line-height: 1.45;
+  padding: 8px 10px;
+  border-radius: 6px;
+  border: 1px solid var(--SmartThemeBorderColor, #555);
+  background: rgba(0, 0, 0, 0.28);
+  max-height: 180px;
+  overflow-y: auto;
+  white-space: pre-wrap;
+  word-break: break-word;
+}
