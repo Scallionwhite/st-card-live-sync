@@ -2,7 +2,7 @@
 
 專為「**電腦製卡 → 手機獨立酒館（外網／行動網路）遊玩**」設計的 SillyTavern 第三方擴充插件。
 
-以後在電腦改完角色卡並推上 GitHub，手機上只要點一下「**一鍵更新訂閱角色卡**」，就會自動下載最新 JSON、**覆蓋原角色卡本體與同名世界書**，保留原有頭像與聊天紀錄，也不會產生 `天衡江湖錄 (1)` 這類重複世界書。
+以後在電腦改完角色卡並推上 GitHub，手機上只要點一下「**一鍵更新訂閱角色卡**」，就會自動下載最新 JSON、**覆蓋原角色卡本體與同名世界書**，保留原有頭像與聊天紀錄，也不會產生 `世界書名稱 (1)` 這類重複世界書。
 
 ---
 
@@ -22,13 +22,13 @@ SillyTavern/public/scripts/extensions/third-party/st-card-live-sync/
 
 ---
 
-## 二、如何防外流地同步《天衡江湖錄》（使用 Private 私人倉庫）
+## 二、如何防外流地同步私人角色卡（使用 Private 私人倉庫）
 
 > **強烈建議將放角色卡的 GitHub 倉庫設為 Private（私人）！** 這樣外人完全看不到、搜不到也下載不到你的角色卡。
 
 1. **電腦端把角色卡推上 Private 私人倉庫**：
-   - 在 GitHub 建立一個 **Private（私人）** 倉庫，將 `dist/天衡江湖錄_V2輕前端.json` 推送上去。
-   - 在 GitHub 網頁點開該 `.json` 檔，複製瀏覽器網址列（例如 `https://github.com/你的帳號/你的私人倉庫/blob/main/dist/天衡江湖錄_V2輕前端.json`）。
+   - 在 GitHub 建立一個 **Private（私人）** 倉庫，將角色卡檔案（例如 `cards/my-card/my-card_v2.json`）推送上去。
+   - 在 GitHub 網頁點開該 `.json` 檔，複製瀏覽器網址列（例如 `https://github.com/你的帳號/你的私人倉庫/blob/main/cards/my-card/my-card_v2.json`）。
 2. **申請一把最小權限的唯讀 Token（只給這一個私人倉庫用）**：
    - 前往 GitHub `Settings → Developer settings → Personal access tokens → Fine-grained tokens → Generate new token`。
    - **Repository access**：選 `Only select repositories` → 只勾選你放角色卡的私人倉庫。
